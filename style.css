@@ -12,3 +12,6 @@ p, li { color: var(--ink); }
 a { color: var(--teal); font-weight: 700; }
 nav { display: flex; gap: 16px; margin-bottom: 24px; }
 footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
+
+.story{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 20px 12px;margin:16px 0 24px}
+.story .sig{font-style:italic;font-weight:700}
